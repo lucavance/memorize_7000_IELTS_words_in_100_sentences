@@ -2,7 +2,7 @@
 
 ## Sentence 61
 
-After this, many researchers switched to autoganzfeld tests-an automated variant of the technique which used computers to perform many of the key tasks such as the random selection of images.
+After this, many researchers switched to autoganzfeld tests – an automated variant of the technique which used computers to perform many of the key tasks such as the random selection of images.
 
 > 此后，许多研究人员转向了自动甘兹菲尔德测试（autoganzfeld tests）——这是该技术的一种自动化变体，利用计算机来执行许多关键任务，例如图像的随机选择。
 
@@ -38,7 +38,7 @@ High achievers have been found to use self-regulatory learning strategies more o
 
 ### 语法笔记
 
-本句的主干是 High achievers have been found and are better able to transfer these strategies。to use ... lower achievers 作主语补足语；此句中运用了比较句型。
+High achievers 是两组谓语的共同主语。have been found to use... 表示研究发现的情况，more often and more effectively than lower achievers 分别比较策略的使用频率和成效。are better able to transfer... 说明他们更能把这些策略运用到陌生任务中。
 
 ## Sentence 65
 
@@ -64,27 +64,27 @@ Not only was a monopoly of cinnamon becoming impossible, but the spice trade ove
 
 Another feature that attracted a lot of attention was an interactive journey through a number of the locations chosen for blockbuster films which had made use of New Zealand’s stunning scenery as a backdrop.
 
-> 另一个吸引了众多关注的特点是一趟互动之旅，这趟旅行穿越了电影大片的若干取景地，这些大片充分利用了新西兰令人叹为观止的风景作为背景。
+> 另一个备受关注的特色是网站上的互动式虚拟旅程。它带访客游览一些电影大片的取景地，这些影片都以新西兰的壮丽风光为背景。
 
 ### 语法笔记
 
-本句的主干是 Another feature was an interactive journey。that 引导一个定语从句，修饰先行词 feature，which 同样也引导了一个定语从句，修饰 blockbuster films；过去分词短语 chosen for blockbuster films 作后置定语修饰 a number of the locations。
+本句的主干是 Another feature was an interactive journey。that attracted a lot of attention 修饰 feature，过去分词短语 chosen for blockbuster films 修饰 locations，which had made use of... 修饰 blockbuster films。上文谈的是新西兰旅游网站，因此 interactive journey 指网站上的虚拟游览。
 
 ## Sentence 68
 
-As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging-the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
+As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging – the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
 
 > 正如研究衰老的学者最近所指出的，目前市面上还没有任何疗法被证实能够减缓人体衰老——也就是分子和细胞层面损伤的累积，这种累积使我们随着年龄增长而更容易体弱多病。
 
 ### 语法笔记
 
-本句主干是 no treatment has been proved to slow human aging。句首 as 引导定语从句，修饰后面整个主句。破折号后面 the build-up ... grow older 是 human aging 的同位语，进一步解释 human aging。that 引导定语从句 that increases ... grow older修饰 the build-up of molecular and cellular damage；句末的 as 引导时间状语从句，表示“当…时候，随着”。
+本句的主干是 no treatment on the market today has been proved to slow human aging。句首的 As researchers on aging noted recently 补充说明主句所述情况已有研究者指出。破折号后的 the build-up... 是 human aging 的同位语。that increases... 修饰 the build-up of molecular and cellular damage，句末的 as we grow older 表示随年龄增长。
 
 ## Sentence 69
 
-We tend to think of climate-as opposed to weather-as something unchanging, yet humanity has been at the mercy of climate change for its entire existence, with at least eight glacial episodes in the past 730,000 years.
+We tend to think of climate – as opposed to weather – as something unchanging, yet humanity has been at the mercy of climate change for its entire existence, with at least eight glacial episodes in the past 730,000 years.
 
-> 我们往往认为气候相对于天气而言是不变的，然而，人类的存在却一直受制于气候的变化，在过去的73万年里至少经历了8个冰期。
+> 我们往往把气候看作不变的，而天气则是多变的。然而，人类自出现以来一直受制于气候变化，仅在过去 73 万年里就至少经历了 8 次冰期。
 
 ### 语法笔记
 
@@ -92,10 +92,10 @@ We tend to think of climate-as opposed to weather-as something unchanging, yet h
 
 ## Sentence 70
 
-In common with all mammals, reptiles and birds, the remote ancestors of tortoises were marine fish and before that various more or less worm-like creatures stretching back, still in the sea, to the primeval bacteria.
+In common with all mammals, reptiles and birds, their remote ancestors were marine fish and before that various more or less worm-like creatures stretching back, still in the sea, to the primeval bacteria.
 
 > 与所有哺乳动物、爬行动物和鸟类一样，陆龟的远祖曾是海洋鱼类；再往前则是海中各种或多或少像蠕虫的生物，其祖先谱系可以一直追溯到原始细菌。
 
 ### 语法笔记
 
-本句的主干按时间顺序展开为 the remote ancestors of tortoises were marine fish and before that [they were] various more or less worm-like creatures。before that 表示“在那之前”，that 指前述海洋鱼类这一演化阶段；后一部分省略了重复的主语和 were。不能删掉 before that 后把鱼类和蠕虫状生物理解为同一阶段。stretching back...to the primeval bacteria 是分词短语，补充说明祖先谱系向更早时期的追溯；still in the sea 是插入的补充说明。
+本句的主语是 their remote ancestors。their 指上文的陆龟。were marine fish 和 before that [were] various more or less worm-like creatures 依次交代两个演化阶段，第二部分承接前面的主语并省略 were。stretching back... to the primeval bacteria 补充说明谱系还可追溯到更早的原始细菌，still in the sea 说明这些早期祖先仍生活在海里。

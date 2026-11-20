@@ -2,13 +2,13 @@
 
 ## Sentence 31
 
-He wanted to give people a feeling of suspense as they see the building first from a distance, and then close-up, and the shape of the building as a whole was that of a box.
+He wanted to give people a feeling of suspense as they see the building first from a distance, and then close-up, and the initial impression he wanted to create from the shape of the building as a whole was that of a box.
 
-> 他希望人们在观看这座建筑时，从远处的初见到近处的细看，都能感受到一种悬念；而这座建筑的整体形状则像一个盒子。
+> 他希望人们先远观、再近看这座建筑时能感到悬念，同时希望建筑的整体外形给人的第一印象像是一个盒子。
 
 ### 语法笔记
 
-本句中第二个 and 连接前后两个分句，构成并列句。前一个分句的主干是 He wanted to give people a feeling of suspense，其中 as 引导时间状语从句。后一个分句的主干是 the shape of the building was that of a box，其中 that 指代前面的 shape 。
+第二个 and 连接前后两个分句。第一分句的主干是 He wanted to give people a feeling of suspense，as they see... 说明人们从远处到近处观看的过程。第二分句的主干是 the initial impression was that of a box。he wanted to create from the shape of the building as a whole 是省略关系词的定语从句，修饰 the initial impression。that of a box 中的 that 代指 impression。
 
 ## Sentence 32
 
@@ -62,9 +62,9 @@ Both social and cognitive types of laughter tap into the same expressive machine
 
 ## Sentence 37
 
-Opinion polls suggest that many people nurture the belief that environmental standards are declining and four factors seem to cause this disjunction between perception and reality.
+Yet opinion polls suggest that many people nurture the belief that environmental standards are declining and four factors seem to cause this disjunction between perception and reality.
 
-> 民意调查显示，许多人坚信环境标准正在下降；然而，这种认知与现实之间的脱节，似乎是由四个因素造成的。
+> 然而，民意调查显示，许多人认为环境状况正在恶化。公众认知与现实之间的这种落差似乎由四个因素造成。
 
 ### 语法笔记
 
@@ -93,13 +93,13 @@ Opinion polls suggest that many people nurture the belief that environmental sta
 
 ## Sentence 38
 
-Natural soil fertility is dropping in many areas because of continuous industrial fertilizer and pesticide use, while the growth of algae is increasing in lakes because of the fertilizer run-off.
+Natural soil fertility is dropping in many areas because of continuous industrial fertiliser and pesticide use, while the growth of algae is increasing in lakes because of the fertiliser run-off.
 
-> 由于持续使用工业肥料和杀虫剂，许多地区的天然土壤肥力正在下降；与此同时，含肥料的径流进入湖泊，使藻类生长增多。
+> 由于持续使用化肥和农药，许多地区的天然土壤肥力正在下降。肥料随径流进入湖泊，又使湖里的藻类越长越多。
 
 ### 语法笔记
 
-本句是由 while 连接的并列句，while 表转折关系，前一分句的主干是 Natural soil fertility is dropping in many areas，后一分句的主干是 the growth of algae is increasing in lakes。本句中出现两次 because of 这个介词短语，后面接名词或相当于名词的成分。
+前半句的主干是 Natural soil fertility is dropping in many areas。while 引出对比，说明湖泊中藻类生长增多。两处 because of 短语分别说明两种变化的原因。fertiliser run-off 指含有肥料的径流。
 
 ## Sentence 39
 
@@ -113,7 +113,7 @@ Within the span of several centuries, the Lapita stretched the boundaries of the
 
 ## Sentence 40
 
-Multiplan insurance may not cover all pre-existing medical conditions—so before you leave be sure to check with them about any long-term illnesses or disabilities that you have.
+Multiplan insurance may not cover all pre-existing medical conditions – so before you leave be sure to check with them about any long-term illnesses or disabilities that you have.
 
 > Multiplan 保险可能并不承保所有既有疾病，因此出发前务必向该保险方核实，你所患的任何长期疾病或残疾是否在承保范围内。
 

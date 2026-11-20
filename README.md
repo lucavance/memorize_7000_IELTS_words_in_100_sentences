@@ -6,6 +6,8 @@
 
 这里只关注句子本身，包括中文翻译、语法结构等，忽略此书延伸拓展的其他雅思词汇。同时，修正了书中句子的拼写错误、以及中文翻译和语法结构讲解错误等。
 
+英文例句逐句核对了《剑桥雅思》5–13 册的阅读原文和听力录音稿，译文和语法笔记也按原文校订。[剑桥雅思原卷](https://eol.nju.edu.cn/courses/ielts-cambridge.html)
+
 重要的是，在这里记录我的学习次数：*9*
 
 > 预期要完成的学习次数 10，时间跨度 2026年03月01日～2026年12月31日。
@@ -31,7 +33,7 @@ From earliest childhood we are so bound up with our system of numeration that it
 
 #### 正确的拼写
 
-As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging-the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
+As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging – the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
 
 > increase -> increases
 
@@ -41,7 +43,7 @@ As researchers on aging noted recently, no treatment on the market today has bee
 
 ### Sentence 03
 
-> Migration is a complex issue, and biologists define it differently, depending in part on what sorts of animals they study.
+> But migration is a complex issue, and biologists define it differently, depending in part on what sorts of animals they study.
 
 > #### 原语法笔记
 > 本句是一个由 and 连接的并列句。前一个分句的主干是 Migration is a... issue，后一个分句的主干是 biologists define it。现在分词短语 depending in part on what sorts of animals they study 作伴随状语，其中 what 引导宾语从句，作 depending on 的宾语；they study是省略 that 的定语从句，修饰 animals。
@@ -103,7 +105,7 @@ As researchers on aging noted recently, no treatment on the market today has bee
 
 ### Sentence 14
 
-> Lee Hall’s analysis of figures comparing the times of the fires and the proportion of seed that germinated was done in a lot of detail-very impressive.
+> His analysis of figures comparing the times of the fires and the proportion of seeds that germinated was done in a lot of detail – very impressive.
 
 > #### 原中文翻译
 > 李·霍尔对火灾发生的次数和种子发芽的比例进行了对比和数字分析，他的分析非常详尽——令人印象深刻。
@@ -113,11 +115,11 @@ As researchers on aging noted recently, no treatment on the market today has bee
 
 #### 正确中文翻译
 
-> 李·霍尔对比较火灾发生时间与种子发芽比例的数据进行了十分详尽的分析，令人印象深刻。
+> 他（李·霍尔）对比较火灾发生时间和种子发芽比例的数据进行了十分详尽的分析，令人印象深刻。
 
 #### 正确语法笔记
 
-本句的主干是 Lee Hall’s analysis of figures was done in a lot of detail。现在分词短语 comparing the times of the fires and the proportion of seed that germinated 作 figures 的后置定语，说明数据所比较的内容；定语从句 that germinated 修饰 seed。the times of the fires 表示火灾发生的时间；句末 very impressive 是对这项分析的补充评价。
+本句的主干是 His analysis of figures was done in a lot of detail。His 指杰克刚提到的研究者 Lee Hall。comparing the times of the fires and the proportion of seeds that germinated 是修饰 figures 的现在分词短语。that germinated 是修饰 seeds 的定语从句。the times of the fires 指火灾发生的时间，破折号后的 very impressive 是杰克对分析的补充评价。
 
 ### Sentence 15
 
@@ -197,7 +199,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 21
 
-> It’s true there are new regulations for mercury emissions from power plants, but these will need billions of dollars to implement and increase costs for everyone.
+> It’s true there are new regulations for mercury emissions from power plants, but these will need billions of dollars to implement, and increase costs for everyone.
 
 > #### 原中文翻译
 > 的确，对发电厂的汞排放有了新的规定，但贯彻这些规定需要数十亿美元，而且还增加了每个人的成本。
@@ -327,14 +329,14 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 31
 
-> He wanted to give people a feeling of suspense as they see the building first from a distance, and then close-up, and the shape of the building as a whole was that of a box.
+> He wanted to give people a feeling of suspense as they see the building first from a distance, and then close-up, and the initial impression he wanted to create from the shape of the building as a whole was that of a box.
 
 > #### 原中文翻译
 > 他想给人们一种悬念之感，当人们从远处看到建筑，然后慢慢接近，整个建筑的形状就像一个盒子。
 
 #### 正确中文翻译
 
-他希望人们在观看这座建筑时，从远处的初见到近处的细看，都能感受到一种悬念；而这座建筑的整体形状则像一个盒子。
+> 他希望人们先远观、再近看这座建筑时能感到悬念，同时希望建筑的整体外形给人的第一印象像是一个盒子。
 
 ### Sentence 32
 
@@ -389,7 +391,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 37
 
-> Opinion polls suggest that many people nurture the belief that environmental standards are declining and four factors seem to cause this disjunction between perception and reality.
+> Yet opinion polls suggest that many people nurture the belief that environmental standards are declining and four factors seem to cause this disjunction between perception and reality.
 
 > #### 原中文翻译
 > 民意调查表明，很多人支持了这一看法，认为环境标准在降低，似乎有四种因素导致这种认识与实际情况的差异。
@@ -399,7 +401,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确中文翻译
 
-> 民意调查显示，许多人坚信环境标准正在下降；然而，这种认知与现实之间的脱节，似乎是由四个因素造成的。
+> 然而，民意调查显示，许多人认为环境状况正在恶化。公众认知与现实之间的这种落差似乎由四个因素造成。
 
 #### 正确语法笔记
 
@@ -428,14 +430,14 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 38
 
-> Natural soil fertility is dropping in many areas because of continuous industrial fertilizer and pesticide use, while the growth of algae is increasing in lakes because of the fertilizer run-off.
+> Natural soil fertility is dropping in many areas because of continuous industrial fertiliser and pesticide use, while the growth of algae is increasing in lakes because of the fertiliser run-off.
 
 > #### 原中文翻译
 > 由于工业肥料和杀虫剂的持续使用，许多地区的自然土壤肥力正在下降，而湖泊中的藻类则因肥料的径流而增加。
 
 #### 正确中文翻译
 
-> 由于持续使用工业肥料和杀虫剂，许多地区的天然土壤肥力正在下降；与此同时，含肥料的径流进入湖泊，使藻类生长增多。
+> 由于持续使用化肥和农药，许多地区的天然土壤肥力正在下降。肥料随径流进入湖泊，又使湖里的藻类越长越多。
 
 ### Sentence 39
 
@@ -457,7 +459,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 40
 
-> Multiplan insurance may not cover all pre-existing medical conditions—so before you leave be sure to check with them about any long-term illnesses or disabilities that you have.
+> Multiplan insurance may not cover all pre-existing medical conditions – so before you leave be sure to check with them about any long-term illnesses or disabilities that you have.
 
 > #### 原中文翻译
 > 多重保险可能没有涵盖所有预先存在的医疗情况，所以在你离开之前，一定要与他们核对任何你有的长期疾病或残疾。
@@ -475,18 +477,18 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 42
 
-> The reasoning is that if you replenish the ice sheets and frozen waters of the high latitudes, more light will be reflected back into space, so reducing the warming of oceans and atmosphere.
+> The reasoning is that if you replenish the ice sheets and frozen waters of the high latitudes, more light will be reflected back into space, so reducing the warming of the oceans and atmosphere.
 
 > #### 原语法笔记
 > 本句的主干是 The reasoning is that。其中 that 引导表语从句，表语从句中含有一个 if 条件句，句尾的 so reducing the warming of oceans and atmosphere 在条件句中作结果状语。
 
 #### 正确语法笔记
 
-本句的主干是 The reasoning is that...，that 引导表语从句。表语从句内，if you replenish... 是条件状语从句，主干是 more light will be reflected back into space。so reducing the warming of oceans and atmosphere 是表示结果的现在分词短语，说明更多光线反射回太空所带来的结果；它不属于狭义的 if 条件从句内部。
+本句的主干是 The reasoning is that...，that 引导表语从句。表语从句中，if you replenish... 是条件状语从句，主干是 more light will be reflected back into space。so reducing the warming of the oceans and atmosphere 是说明结果的现在分词短语。
 
 ### Sentence 43
 
-> A final theory is related to group behaviour , and suggests that sea mammals cannot distinguish between sick and healthy leaders and will follow sick leaders, even to an inevitable death.
+> A final theory is related to group behaviour, and suggests that sea mammals cannot distinguish between sick and healthy leaders and will follow sick leaders, even to an inevitable death.
 
 > #### 原中文翻译
 > 最后的这一理论与集体行为有关，认为海洋哺乳动物不能区分病态和健康的领导者，它们会跟随生病的领导者，甚至最终不可避免地死亡。
@@ -526,14 +528,14 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 48
 
-> The typical way of talking to a baby-high-pitched, exaggerated and repetitious-is a source of fascination for linguists who hope to understand how “baby talk” impacts on learning.
+> The typical way of talking to a baby – high-pitched, exaggerated and repetitious – is a source of fascination for linguists who hope to understand how ‘baby talk’ impacts on learning.
 
 > #### 原中文翻译
 > 对那些希望了解“婴儿牙牙学语声”是如何影响学习的语言学家来说，与婴儿高声调的、夸张的、重复的典型说话方式令语言学家感兴趣。
 
 #### 正确中文翻译
 
-> 人们对婴儿说话时，通常会提高声调、夸张表达并反复重复；这种说话方式令希望了解它如何影响学习的语言学家着迷。
+> 人们对婴儿说话时，通常声调较高、语气夸张，并频繁重复。这种说话方式令语言学家着迷，他们希望弄清这种“婴儿话”如何影响学习。
 
 ### Sentence 49
 
@@ -559,7 +561,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 51
 
-> They think the population of Rapa Nui grew rapidly and then remained more or less stable until the arrival of the Europeans, who introduced deadly diseases to which islanders had no immunity.
+> They think its population grew rapidly and then remained more or less stable until the arrival of the Europeans, who introduced deadly diseases to which islanders had no immunity.
 
 > #### 原中文翻译
 > 他们认为，拉帕努伊岛人口增长迅速，在欧洲人到来之前保持基本稳定，欧洲人带来了致命的疾病，而岛民对这些疾病没有免疫力。
@@ -570,7 +572,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 52
 
-> Anyway, even though these noise maps are fairly crude, they’ve been useful in providing information and raising awareness that noise matters, we need to deal with it and so it’s a political matter.
+> But anyway, even though these noise maps are fairly crude, they’ve been useful in providing information and raising awareness that noise matters, we need to deal with it and so it’s a political matter.
 
 > #### 原中文翻译
 > 无论如何，尽管这些噪音地图粗糙且不完善，但它们在提供信息和提高人们对噪音的认识方面很有用，我们需要解决这个问题，所以这是一个政治问题。
@@ -580,11 +582,11 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确中文翻译
 
-> 无论如何，尽管这些噪音地图相当粗略，但它们发挥了重要作用：不仅提供了相关信息，还提高了人们的意识，让人们认识到“噪音问题不容忽视，必须加以解决，也因此，这是一个政治议题”。
+> 不过话说回来，尽管这些噪声地图相当粗略，它们仍有助于提供信息，让人们意识到噪声问题值得关注。我们需要处理这个问题，因此它是一个公共政策问题。
 
 #### 正确语法笔记
 
-本句前半部分的主干是 they’ve been useful in providing information and raising awareness，even though these noise maps are fairly crude 是让步状语从句。按口语中连续列举所认识到的内容来读，that 后的 noise matters、we need to deal with it 和 so it’s a political matter 可以共同说明 awareness；当前译文采用这种读法。也可以把 we need to deal with it... 理解为后续独立陈述，因此不能仅凭逗号认定 that 从句必然一直管辖到句末。deal with it 中的 it 指噪音问题；it’s a political matter 中的 it 可指同一议题，也可概括处理该问题这件事。
+But anyway 承接前文。even though these noise maps are fairly crude 是让步状语从句，主干是 they’ve been useful in providing information and raising awareness。that noise matters 说明人们所认识到的内容。后面的 we need to deal with it 和 so it’s a political matter 顺着这个判断说明解决噪声问题的必要性及其公共政策意义，体现了录音稿中口语分句的连接方式。
 
 ### Sentence 54
 
@@ -617,7 +619,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 56
 
-> What we’ve decided to present today is information about just three species-because we felt these gave a good indication of the processes at work in rural and urban settings as a whole.
+> What we’ve decided to present today is information about just three species – because we felt these gave a good indication of the processes at work in rural and urban settings as a whole.
 
 > #### 原中文翻译
 > 今天我们决定介绍有关三个物种的信息，因为我们觉得这些信息整体上很好地象征了农村和城市环境中的工作过程。
@@ -639,7 +641,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 58
 
-> Memory consolidation, the next step in forming an episodic memory, is the process by which memories of encoded information are strengthened, stabilized and stored to facilitate later retrieval.
+> Memory consolidation, the next step in forming an episodic memory, is the process by which memories of encoded information are strengthened, stabilised and stored to facilitate later retrieval.
 
 > #### 原语法笔记
 > 本句的主干是 Memory consolidation is the process。the next step in forming an episodic memory 作插入语，解释说明主语 Memory consolidation，which 引导的定语从句修饰 the process，不定式短语 to facilitate later retrieval 在从句中作目的状语。
@@ -650,7 +652,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 61
 
-> After this, many researchers switched to autoganzfeld tests-an automated variant of the technique which used computers to perform many of the key tasks such as the random selection of images.
+> After this, many researchers switched to autoganzfeld tests – an automated variant of the technique which used computers to perform many of the key tasks such as the random selection of images.
 
 > #### 原中文翻译
 > 此后，很多研究人员转而进行自动超感知觉全域测试——使用自动化技术，利用电脑完成诸如随机选择图像等许多重要任务。
@@ -690,7 +692,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 68
 
-> As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging-the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
+> As researchers on aging noted recently, no treatment on the market today has been proved to slow human aging – the build-up of molecular and cellular damage that increases vulnerability to infirmity as we grow older.
 
 > #### 原中文翻译
 > 就像老龄化研究者最近所指出的那样，目前市面上没有一种疗法被证实可以减缓人体衰老——随着我们慢慢变老，分子与细胞损坏也逐渐增加，这就增加了我们体弱多病的几率。
@@ -701,7 +703,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 69
 
-> We tend to think of climate-as opposed to weather-as something unchanging, yet humanity has been at the mercy of climate change for its entire existence, with at least eight glacial episodes in the past 730,000 years.
+> We tend to think of climate – as opposed to weather – as something unchanging, yet humanity has been at the mercy of climate change for its entire existence, with at least eight glacial episodes in the past 730,000 years.
 
 > #### 原中文翻译
 > 我们往往认为气候相对于天气而言是不变的，然而，人类的存在却一直受制于气候的变化，在过去的73万年里至少经历了8个冰河时期。
@@ -711,7 +713,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确中文翻译
 
-> 我们往往认为气候相对于天气而言是不变的，然而，人类的存在却一直受制于气候的变化，在过去的73万年里至少经历了8个冰期。
+> 我们往往把气候看作不变的，而天气则是多变的。然而，人类自出现以来一直受制于气候变化，仅在过去 73 万年里就至少经历了 8 次冰期。
 
 #### 正确语法笔记
 
@@ -719,7 +721,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 70
 
-> In common with all mammals, reptiles and birds, the remote ancestors of tortoises were marine fish and before that various more or less worm-like creatures stretching back, still in the sea, to the primeval bacteria.
+> In common with all mammals, reptiles and birds, their remote ancestors were marine fish and before that various more or less worm-like creatures stretching back, still in the sea, to the primeval bacteria.
 
 > #### 原中文翻译
 > 与所有的哺乳动物、爬行动物和鸟类一样，乌龟的远祖是海洋中的鱼类，更早之前，它们是海洋中各种类似蠕虫的生物，这些生物可以追溯到原始细菌。
@@ -733,11 +735,11 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确语法笔记
 
-本句的主干按时间顺序展开为 the remote ancestors of tortoises were marine fish and before that [they were] various more or less worm-like creatures。before that 表示“在那之前”，that 指前述海洋鱼类这一演化阶段；后一部分省略了重复的主语和 were。不能删掉 before that 后把鱼类和蠕虫状生物理解为同一阶段。stretching back...to the primeval bacteria 是分词短语，补充说明祖先谱系向更早时期的追溯；still in the sea 是插入的补充说明。
+本句的主语是 their remote ancestors。their 指上文的陆龟。were marine fish 和 before that [were] various more or less worm-like creatures 依次交代两个演化阶段，第二部分承接前面的主语并省略 were。stretching back... to the primeval bacteria 补充说明谱系还可追溯到更早的原始细菌，still in the sea 说明这些早期祖先仍生活在海里。
 
 ### Sentence 71
 
-> It is finished manufactured products that dominate the flow of trade, and, thanks to technological advances such as lightweight components, manufactured goods themselves have tended to become lighter and less bulky.
+> Today, it is finished manufactured products that dominate the flow of trade, and, thanks to technological advances such as lightweight components, manufactured goods themselves have tended to become lighter and less bulky.
 
 > #### 原中文翻译
 > 正是制成品主导着贸易流动，而且由于技术进步，比如轻量化的部件，制成品本身趋向于变得更轻便而不那么笨重。
@@ -747,7 +749,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确中文翻译
 
-> 正是制成品主导着贸易流动，而且由于轻量化部件等技术进步，制成品本身趋向于重量更轻、体积更小。
+> 如今，主导贸易流动的是制成品。得益于轻量化部件等技术进步，制成品本身也越来越轻、体积越来越小。
 
 #### 正确语法笔记
 
@@ -755,7 +757,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 72
 
-> It’s true that the actual construction of the house was harmful to the environment, mainly because they had to use massive amounts of concrete-one of the biggest sources of carbon dioxide in manufacturing.
+> It’s true that the actual construction of the house was harmful to the environment, mainly because they had to use massive amounts of concrete – one of the biggest sources of carbon dioxide in manufacturing.
 
 > #### 原中文翻译
 > 确实，实际的房屋建造对环境有害，主要是因为它们不得不使用大量的混凝土——混凝土是制造业最大的二氧化碳来源之一。
@@ -766,7 +768,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 ### Sentence 73
 
-> The difficulty with the evidence produced by these studies, fascinating as they are in collecting together anecdotes and apparent similarities and exceptions, is that they are not what we would today call norm-referenced.
+> However, the difficulty with the evidence produced by these studies, fascinating as they are in collecting together anecdotes and apparent similarities and exceptions, is that they are not what we would today call norm-referenced.
 
 > #### 原中文翻译
 > 这些研究收集了奇闻轶事、明显的相似点与特例，因此很吸引人，然而，这些证据所带来的难题是，它们不是我们现在所称的常模参照。
@@ -776,7 +778,7 @@ It would seem that... 是无人称表达，句首 It 是无具体指代的虚位
 
 #### 正确中文翻译
 
-> 尽管这些研究把种种轶事、表面上的相似之处以及例外情况汇集在一起，颇为引人入胜，但它们所产生的证据有一个问题：这些研究并不是我们今天所说的“以常模为参照的”研究。
+> 不过，尽管这些研究把种种轶事、表面上的相似之处以及例外情况汇集在一起，颇为引人入胜，但它们所产生的证据有一个问题：这些研究并不是我们今天所说的“以常模为参照的”研究。
 
 #### 正确语法笔记
 
@@ -801,7 +803,7 @@ The difficulty ... is that ...。
 
 ### Sentence 74
 
-> Businesses are finding that ethnography can offer them deeper insight into the possible needs of customers, either present or future, as well as providing valuable information about their attitudes towards existing products.
+> Well, businesses are finding that ethnography can offer them deeper insight into the possible needs of customers, either present or future, as well as providing valuable information about their attitudes towards existing products.
 
 > #### 原中文翻译
 > 企业发现，人种学可以让其更深入地了解顾客的可能需求，无论是现在的还是未来的，也可以提供他们对现有产品相关态度的有价值的信息。
@@ -811,7 +813,7 @@ The difficulty ... is that ...。
 
 #### 正确中文翻译
 
-> 企业发现，民族志研究不仅能帮助它们更深入地了解现有或未来顾客可能的需求，还能提供有关顾客对现有产品态度的宝贵信息。
+> 其实，企业发现，民族志研究不仅能帮助它们更深入地了解现有或未来顾客可能的需求，还能提供有关顾客对现有产品态度的宝贵信息。
 
 #### 正确语法笔记
 
@@ -892,7 +894,7 @@ The difficulty ... is that ...。
 
 ### Sentence 81
 
-> By timing the transit from two widely-separated locations, teams of astronomers could calculate the parallax angle-the apparent difference in position of an astronomical body due to a difference in the observer’s position.
+> By timing the transit from two widely-separated locations, teams of astronomers could calculate the parallax angle – the apparent difference in position of an astronomical body due to a difference in the observer’s position.
 
 > #### 原中文翻译
 > 通过从两个相距甚远的地方计算行星的凌日时间，天文学家小组可以计算出视差角——天体的位置由于观测者的位置不同而产生的明显差异。
@@ -921,14 +923,14 @@ The difficulty ... is that ...。
 
 ### Sentence 83
 
-> On the negative side, this type of organization doesn’t always act effectively, because it depends too much on one or two people at the top, and when these people make poor decisions there’s no-one else who can influence them.
+> But on the negative side, this type of organisation doesn’t always act effectively, because it depends too much on one or two people at the top, and when these people make poor decisions there’s no-one else who can influence them.
 
 > #### 原中文翻译
 > 不利的一面是，这种类型的组织方式并不总是有效的，因为它主要依靠一两个高层领导人物，当这些人做了糟糕的决策时，没有人能够影响得了他们。
 
 #### 正确中文翻译
 
-> 不利的一面是，这种类型的组织方式并不总是有效的，因为它过度依赖一两个高层领导人物，当这些人做了糟糕的决策时，没有人能够影响得了他们。
+> 但这种组织也有不利的一面，运作起来并不总是有效。它过度依赖一两名高层，一旦这些人决策失误，其他人就无法影响他们。
 
 ### Sentence 86
 
@@ -961,7 +963,7 @@ The difficulty ... is that ...。
 
 ### Sentence 88
 
-> Many CEOs combine two opposing characteristics: confidence-that is, the belief that they’re capable of great achievements-with a high level of anxiety, a fear of missing targets, whether set by themselves or by the directors of the company.
+> Many CEOs combine two opposing characteristics: confidence – that is, the belief that they’re capable of great achievements – with a high level of anxiety, a fear of missing targets, whether set by themselves or by the directors of the company.
 
 > #### 原中文翻译
 > 许多CEO都有两种相反的特征：自信——即相信自己有能力取得巨大成就——高度的焦虑，害怕自己或公司董事设定的目标落空。
@@ -990,7 +992,7 @@ The difficulty ... is that ...。
 
 ### Sentence 90
 
-> This approach is summarized in the statement that it is the task of the grammarian to describe, not to prescribe-to record the facts of linguistic diversity, and not to attempt the impossible tasks of evaluating language variation or halting language change.
+> This approach is summarised in the statement that it is the task of the grammarian to describe, not prescribe – to record the facts of linguistic diversity, and not to attempt the impossible tasks of evaluating language variation or halting language change.
 
 > #### 原中文翻译
 > 这种方法总结如下：语法学家的任务是描述而不是规定——记录语言多样性的事实，而不是试图完成评估语言变异或停止语言变化这些不可能的任务。
@@ -1004,14 +1006,12 @@ The difficulty ... is that ...。
 
 #### 正确语法笔记
 
-本句的主干是 This approach is summarized in the statement。
+本句的主干是 This approach is summarised in the statement。
 
-- This approach 是主语；is summarized 是一般现在时的被动语态，表示“被概括”；in the statement 表示这一方法在后面的陈述中得到概括。
-- that 引导同位语从句，说明 the statement 的具体内容。that 在从句中不充当句子成分。
-- 在 it is the task of the grammarian to describe, not to prescribe 中，it 是形式主语；真正的主语是后置的不定式短语 to describe，not to prescribe 对它作否定对照；the task of the grammarian 是表语。整体意思是“语法学家的任务是描述，而不是规定”。
-- 原文 prescribe 后的连字符在这里起破折号的作用，其后的内容进一步解释前面的两种做法：to record the facts of linguistic diversity 对应 to describe，说明“描述”就是记录语言多样性的事实；not to attempt the impossible tasks... 对应 not to prescribe，说明不应试图评判语言变异或阻止语言变化。
-- and 连接的是破折号后 to record... 和 not to attempt... 这两个作解释说明的不定式短语，不应把它们与破折号前的 to describe、not to prescribe 混成一组并列结构。
-- of evaluating language variation or halting language change 修饰 tasks，说明任务的具体内容；evaluating language variation 和 halting language change 是由 or 连接的两个动名词短语，共同作介词 of 的宾语。
+- that 引导同位语从句，说明 the statement 的内容。
+- it 是形式主语，to describe, not prescribe 是后置的不定式结构。describe 和 prescribe 共用 to，not 表示对后一动作的否定。
+- 破折号后的 to record... 和 not to attempt... 由 and 连接，分别解释描述语言和避免规定语言意味着什么。
+- of evaluating language variation or halting language change 修饰 tasks，of 的宾语由 or 连接两个动名词短语。
 
 ### Sentence 92
 
@@ -1026,7 +1026,7 @@ The difficulty ... is that ...。
 
 ### Sentence 95
 
-> The antiseptic properties of tannin, the active ingredient in tea, and of hops in beer-plus the fact that both are made with boiled water-allowed urban communities to flourish at close quarters without succumbing to water-borne diseases such as dysentery.
+> The antiseptic properties of tannin, the active ingredient in tea, and of hops in beer – plus the fact that both are made with boiled water – allowed urban communities to flourish at close quarters without succumbing to water-borne diseases such as dysentery.
 
 > #### 原中文翻译
 > 茶中的活性成分单宁和啤酒中的啤酒花这两种物质的抗菌性能，加上它们都是用开水制作加工的事实，使城市社群在拥挤的区域得以繁荣，免遭诸如痢疾之类的水传播疾病。
@@ -1036,15 +1036,15 @@ The difficulty ... is that ...。
 
 #### 正确中文翻译
 
-> 茶中活性成分单宁的抗菌特性、啤酒中啤酒花的抗菌特性，再加上茶和啤酒都用煮沸的水制成，使城市居民能够在密集聚居的环境中繁荣发展，而不至于罹患痢疾等水传播疾病。
+> 茶的活性成分单宁和啤酒中的啤酒花都具有抗菌作用，加上两种饮品都用煮沸过的水制成，这些因素让密集聚居的城市社区得以发展，免受痢疾等水传播疾病的严重侵袭。
 
 #### 正确语法笔记
 
-本句的主干是 The antiseptic properties of tannin, and of hops in beer allowed urban communities to flourish。the active ingredient in tea 是 tannin 的同位语；of tannin 和 of hops in beer 是并列的介词短语，共同修饰 properties。破折号之间 plus the fact... 是补充成分，that 引导同位语从句说明 the fact，其中 both 指茶和啤酒，不是单宁和啤酒花。without succumbing to... 说明城市居民繁荣发展时免于疾病侵袭的情况。
+本句的主干是 The antiseptic properties of tannin and of hops in beer allowed urban communities to flourish。the active ingredient in tea 是 tannin 的同位语。of tannin 和 of hops in beer 并列修饰 properties。破折号之间的 plus the fact... 补充说明另一项促成条件。that 从句说明 the fact 的内容，both 指茶和啤酒。without succumbing to... 说明密集聚居的城市社区得以发展时避免了什么。
 
 ### Sentence 96
 
-> As recently as 1993, engineers made a major breakthrough by discovering so called turbo codes-which come very close to Shannon’s ultimate limit for the maximum rate that data can be transmitted reliably, and now play a key role in the mobile videophone revolution.
+> As recently as 1993, engineers made a major breakthrough by discovering so-called turbo codes – which come very close to Shannon’s ultimate limit for the maximum rate that data can be transmitted reliably, and now play a key role in the mobile videophone revolution.
 
 > #### 原中文翻译
 > 就在最近的1993年，工程师们取得了一项重大突破，发现了所谓的Turbo码，这与Shannon提出的数据可以安全传送的最大速度极限非常接近。现在，Turbo码在移动可视电话变革中起着关键作用。
@@ -1058,7 +1058,7 @@ The difficulty ... is that ...。
 
 #### 正确语法笔记
 
-本句的主干是 engineers made a major breakthrough。by discovering so called turbo codes 作方式状语；which 引导非限制性定语从句修饰 turbo codes，come 和 play 是从句中的并列谓语。the maximum rate 后的 that data can be transmitted reliably 是定语从句，相当于 at which data can be transmitted reliably，修饰 rate，而不是说明其内容的同位语从句。reliably 表示可靠地，不是安全地。As recently as 1993 和 now 以原文写作时点为参照，不能理解成相对于读者今天的时间。
+本句的主干是 engineers made a major breakthrough。by discovering so-called turbo codes 作方式状语；which 引导非限制性定语从句修饰 turbo codes，come 和 play 是从句中的并列谓语。the maximum rate 后的 that data can be transmitted reliably 是定语从句，相当于 at which data can be transmitted reliably，修饰 rate，而不是说明其内容的同位语从句。reliably 表示可靠地，不是安全地。As recently as 1993 和 now 以原文写作时点为参照，不能理解成相对于读者今天的时间。
 
 ### Sentence 97
 
@@ -1091,7 +1091,7 @@ The difficulty ... is that ...。
 
 ### Sentence 99
 
-> Already in laboratory trials they have tested strategies for neutralizing the power of thunderstorms, and this winter they will brave real storms, equipped with an armoury of lasers that they will be pointing towards the heavens to discharge thunderclouds before lightning can strike.
+> Already in laboratory trials they have tested strategies for neutralising the power of thunderstorms, and this winter they will brave real storms, equipped with an armoury of lasers that they will be pointing towards the heavens to discharge thunderclouds before lightning can strike.
 
 > #### 原语法笔记
 > 本句是 and 连接的并列句。前一分句的主干是 they have tested strategies，后一分句的主干是 they will brave real storms。for neutralising the power of thunderstorms 作后置定语修饰 strategies；过去分词短语 equipped with... can strike 表被动，作方式状语，意为“配备着”；that 引导定语从句，修饰 an armoury of lasers。
@@ -1102,7 +1102,7 @@ The difficulty ... is that ...。
 
 ### Sentence 100
 
-> Eliminating the secrecy surrounding pay by openly communicating everyone’s remuneration, publicizing performance bonuses and allocating annual salary increases in a lump sum rather than spreading them out over an entire year are examples of actions that will make rewards more visible and potentially more motivating.
+> Eliminating the secrecy surrounding pay by openly communicating everyone’s remuneration, publicising performance bonuses and allocating annual salary increases in a lump sum rather than spreading them out over an entire year are examples of actions that will make rewards more visible and potentially more motivating.
 
 > #### 原中文翻译
 > 通过公开交流每个人的薪酬，公开绩效奖金并把年度加薪一次付清，而不是分摊到全年来消除围绕薪酬的秘密，这样的行为范例会让奖励更明显，更有可能起到激励作用。
@@ -1116,4 +1116,4 @@ The difficulty ... is that ...。
 
 #### 正确语法笔记
 
-由三个动名词短语组成的并列结构 Eliminating the secrecy..., publicizing performance bonuses, and allocating annual salary increases...共同构成了句子的主语。现在分词短语 surrounding pay 作后置定语，修饰 secrecy。by openly communicating everyone’s remuneration 是方式状语，解释如何消除保密。that 引导了定语从句，修饰 actions。
+由三个动名词短语组成的并列结构 Eliminating the secrecy..., publicising performance bonuses, and allocating annual salary increases...共同构成了句子的主语。现在分词短语 surrounding pay 作后置定语，修饰 secrecy。by openly communicating everyone’s remuneration 是方式状语，解释如何消除保密。that 引导了定语从句，修饰 actions。

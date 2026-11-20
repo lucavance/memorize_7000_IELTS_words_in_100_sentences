@@ -2,23 +2,23 @@
 
 ## Sentence 51
 
-They think the population of Rapa Nui grew rapidly and then remained more or less stable until the arrival of the Europeans, who introduced deadly diseases to which islanders had no immunity.
+They think its population grew rapidly and then remained more or less stable until the arrival of the Europeans, who introduced deadly diseases to which islanders had no immunity.
 
 > 他们认为，拉帕努伊岛的人口曾迅速增长，随后在欧洲人抵达前一直保持相对稳定。这些欧洲人带来了致命的疾病，而岛民对这些疾病毫无免疫力。
 
 ### 语法笔记
 
-本句的主干是 They think。think 后是一个省略了 that 的宾语从句，在这个宾语从句中，who 引导非限制性定语从句修饰 the Europeans，定语从句 to which islanders had no immunity 修饰 diseases。
+They 指上文的研究者 Hunt 和 Lipo，its 指拉帕努伊岛。think 后接省略 that 的宾语从句，grew 和 remained 是该从句的两个并列谓语。who introduced... 是补充说明 the Europeans 的非限制性定语从句。to which islanders had no immunity 修饰 deadly diseases，其中 to 来自 have no immunity to sth.。
 
 ## Sentence 52
 
-Anyway, even though these noise maps are fairly crude, they’ve been useful in providing information and raising awareness that noise matters, we need to deal with it and so it’s a political matter.
+But anyway, even though these noise maps are fairly crude, they’ve been useful in providing information and raising awareness that noise matters, we need to deal with it and so it’s a political matter.
 
-> 无论如何，尽管这些噪音地图相当粗略，但它们发挥了重要作用：不仅提供了相关信息，还提高了人们的意识，让人们认识到“噪音问题不容忽视，必须加以解决，也因此，这是一个政治议题”。
+> 不过话说回来，尽管这些噪声地图相当粗略，它们仍有助于提供信息，让人们意识到噪声问题值得关注。我们需要处理这个问题，因此它是一个公共政策问题。
 
 ### 语法笔记
 
-本句前半部分的主干是 they’ve been useful in providing information and raising awareness，even though these noise maps are fairly crude 是让步状语从句。按口语中连续列举所认识到的内容来读，that 后的 noise matters、we need to deal with it 和 so it’s a political matter 可以共同说明 awareness；当前译文采用这种读法。也可以把 we need to deal with it... 理解为后续独立陈述，因此不能仅凭逗号认定 that 从句必然一直管辖到句末。deal with it 中的 it 指噪音问题；it’s a political matter 中的 it 可指同一议题，也可概括处理该问题这件事。
+But anyway 承接前文。even though these noise maps are fairly crude 是让步状语从句，主干是 they’ve been useful in providing information and raising awareness。that noise matters 说明人们所认识到的内容。后面的 we need to deal with it 和 so it’s a political matter 顺着这个判断说明解决噪声问题的必要性及其公共政策意义，体现了录音稿中口语分句的连接方式。
 
 ## Sentence 53
 
@@ -52,7 +52,7 @@ In its most general sense, prescriptivism is the view that one variety of langua
 
 ## Sentence 56
 
-What we’ve decided to present today is information about just three species-because we felt these gave a good indication of the processes at work in rural and urban settings as a whole.
+What we’ve decided to present today is information about just three species – because we felt these gave a good indication of the processes at work in rural and urban settings as a whole.
 
 > 今天我们决定只介绍三个物种的情况，因为我们认为，这三个物种能够很好地反映城乡环境中总体上正在起作用的过程。
 
@@ -72,9 +72,9 @@ The results of a 14-year study to be announced later this month reveal that the 
 
 ## Sentence 58
 
-Memory consolidation, the next step in forming an episodic memory, is the process by which memories of encoded information are strengthened, stabilized and stored to facilitate later retrieval.
+Memory consolidation, the next step in forming an episodic memory, is the process by which memories of encoded information are strengthened, stabilised and stored to facilitate later retrieval.
 
-> 记忆巩固是形成情节记忆的下一个步骤，是增强、稳定和储存编码信息的记忆，以便日后检索的过程。
+> 记忆巩固是形成情节记忆的下一步。在这一过程中，编码信息的记忆会得到强化、变得稳定并被储存下来，以便日后提取。
 
 ### 语法笔记
 
@@ -82,13 +82,13 @@ Memory consolidation, the next step in forming an episodic memory, is the proces
 
 ## Sentence 59
 
-In the course of conducting research in a number of industries and working directly with companies, we have discovered that managers often fail to recognize the less obvious but profound ways these trends are influencing consumers’ aspirations, attitudes, and behaviours.
+But in the course of conducting research in a number of industries and working directly with companies, we have discovered that managers often fail to recognize the less obvious but profound ways these trends are influencing consumers’ aspirations, attitudes, and behaviors.
 
-> 在对一些行业进行研究并与公司直接合作的过程中，我们发现，经理们往往没有认识到这些趋势正影响着消费者的期望、态度和行为，虽不明显但影响极大。
+> 不过，在研究多个行业并与企业直接合作的过程中，我们发现，管理者往往看不出这些趋势对消费者的追求、态度和行为有哪些不易察觉却又深远的影响。
 
 ### 语法笔记
 
-本句的主干是 we have discovered that。句首的介词短语 in the course of ... with companies 作状语，that 引导的宾语从句作 discovered 的宾语，这个宾语从句又含有一个定语从句 these trends ... and behaviors，修饰前面的名词 ways。
+本句的主干是 we have discovered that...。in the course of... 是时间状语，其中 conducting research 和 working directly with companies 并列。that 引导 discovered 的宾语从句。these trends are influencing... 是修饰 ways 的定语从句，说明影响消费者的方式。less obvious 和 profound 都修饰 ways。
 
 ## Sentence 60
 

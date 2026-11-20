@@ -32,13 +32,13 @@ In order to track temporal hours during the day, inventors created sundials, whi
 
 ## Sentence 14
 
-Lee Hall’s analysis of figures comparing the times of the fires and the proportion of seed that germinated was done in a lot of detail-very impressive.
+His analysis of figures comparing the times of the fires and the proportion of seeds that germinated was done in a lot of detail – very impressive.
 
-> 李·霍尔对比较火灾发生时间与种子发芽比例的数据进行了十分详尽的分析，令人印象深刻。
+> 他（李·霍尔）对比较火灾发生时间和种子发芽比例的数据进行了十分详尽的分析，令人印象深刻。
 
 ### 语法笔记
 
-本句的主干是 Lee Hall’s analysis of figures was done in a lot of detail。现在分词短语 comparing the times of the fires and the proportion of seed that germinated 作 figures 的后置定语，说明数据所比较的内容；定语从句 that germinated 修饰 seed。the times of the fires 表示火灾发生的时间；句末 very impressive 是对这项分析的补充评价。
+本句的主干是 His analysis of figures was done in a lot of detail。His 指杰克刚提到的研究者 Lee Hall。comparing the times of the fires and the proportion of seeds that germinated 是修饰 figures 的现在分词短语。that germinated 是修饰 seeds 的定语从句。the times of the fires 指火灾发生的时间，破折号后的 very impressive 是杰克对分析的补充评价。
 
 ## Sentence 15
 

@@ -2,7 +2,7 @@
 
 ## Sentence 01
 
-There is considerable debate over how we should react if we detect a signal from an alien civilization.
+There is considerable debate over how we should react if we detect a signal from an alien civilisation.
 
 > 如果我们探测到了来自外星文明的信号，我们应该如何回应是一个备受争议的问题。
 
@@ -22,9 +22,9 @@ The two world wars, which interrupted the supply of raw material from Japan, als
 
 ## Sentence 03
 
-Migration is a complex issue, and biologists define it differently, depending in part on what sorts of animals they study.
+But migration is a complex issue, and biologists define it differently, depending in part on what sorts of animals they study.
 
-> 迁徙是一个复杂的问题，生物学家对它有不同的定义，部分取决于他们研究的动物种类。
+> 不过，迁徙是个复杂的问题。生物学家对迁徙的定义各不相同，部分取决于他们研究的动物种类。
 
 ### 语法笔记
 
@@ -32,23 +32,23 @@ Migration is a complex issue, and biologists define it differently, depending in
 
 ## Sentence 04
 
-One way is by organizing backstage tours, so people can be shown round the building and learn how a theatre operates.
+One way is by organising backstage tours, so people can be shown round the building and learn how a theatre operates.
 
-> 一种方式是组织后台参观，这样人们就可以参观建筑，了解剧院是如何运作的。
+> 一种方式是组织剧院后台参观。这样，人们就能在导览人员的带领下参观剧院大楼，了解剧院如何运作。
 
 ### 语法笔记
 
-本句是一个由 so 连接的并列句，其中 so 表示结果。前一个分句的主干是 One way is by organising backstage tours，后一个分句的主干是 people can be shown round the building and learn...，how 引导的宾语从句作 learn 的宾语。
+本句由 so 连接前后两个分句，so 引出组织后台参观所带来的结果。by organising backstage tours 是介词短语，在 One way is ... 中作表语。后半句中 can 统辖 be shown round the building 和 learn...，how a theatre operates 是 learn 的宾语。
 
 ## Sentence 05
 
-What I'm afraid will happen is that books and magazines will all disappear, and there’ll just be rows and rows of computers.
+What I’m afraid will happen is that books and magazines will all disappear, and there’ll just be rows and rows of computers.
 
 > 我担心会发生的是，书和杂志都将消失，剩下的只有一排排电脑。
 
 ### 语法笔记
 
-本句的主干是 What I'm afraid will happen is that...。其中what 引导一个主语从句，I'm afraid 作插入语，表明说话者的态度；that 引导表语从句 books and magazines ... rows of computers。
+本句的主语是 What I’m afraid will happen。what 是 will happen 的主语，I’m afraid 表示说话者的担忧。is 后的 that 从句作表语，and 在该从句内连接 books and magazines will all disappear 和 there’ll just be rows and rows of computers。
 
 ## Sentence 06
 
@@ -64,17 +64,17 @@ The psychological laboratory has a strong claim to legitimacy and evokes trust a
 
 The displays of art museums serve as a warning of what critical practices can emerge when spontaneous criticism is suppressed.
 
-> 艺术博物馆的陈列警示我们当自发的（艺术）批评被压制时会出现何种（艺术）批评。
+> 艺术博物馆的陈列提醒我们，一旦自发的批评受到压制，可能出现怎样的艺术批评做法。
 
 ### 语法笔记
 
-本句的主干是 The displays of art museums serve as a warning。句中 what 引导的宾语从句作介词 of 的宾语，“of + 宾语从句”一起修饰 a warning。when 在此处引导时间状语从句。
+本句的主干是 The displays of art museums serve as a warning。what critical practices can emerge... 整体是作 of 宾语的间接疑问从句，其中 what critical practices 作 emerge 的主语。when 引导时间状语从句，说明这些批评做法出现的情形。
 
 ## Sentence 08
 
 Vertical farming is an attempt to address the undoubted problems that we face in producing enough food for a growing population.
 
-> 垂直农业试图解决我们在为不断增长的人口生产足够粮食时所面临的不容置疑的问题。
+> 垂直农业试图解决我们在为不断增长的人口生产足够粮食时遇到的实际难题。
 
 ### 语法笔记
 

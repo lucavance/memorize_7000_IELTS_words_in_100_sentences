@@ -2,9 +2,9 @@
 
 ## Sentence 71
 
-It is finished manufactured products that dominate the flow of trade, and, thanks to technological advances such as lightweight components, manufactured goods themselves have tended to become lighter and less bulky.
+Today, it is finished manufactured products that dominate the flow of trade, and, thanks to technological advances such as lightweight components, manufactured goods themselves have tended to become lighter and less bulky.
 
-> 正是制成品主导着贸易流动，而且由于轻量化部件等技术进步，制成品本身趋向于重量更轻、体积更小。
+> 如今，主导贸易流动的是制成品。得益于轻量化部件等技术进步，制成品本身也越来越轻、体积越来越小。
 
 ### 语法笔记
 
@@ -12,7 +12,7 @@ It is finished manufactured products that dominate the flow of trade, and, thank
 
 ## Sentence 72
 
-It’s true that the actual construction of the house was harmful to the environment, mainly because they had to use massive amounts of concrete-one of the biggest sources of carbon dioxide in manufacturing.
+It’s true that the actual construction of the house was harmful to the environment, mainly because they had to use massive amounts of concrete – one of the biggest sources of carbon dioxide in manufacturing.
 
 > 的确，这座房屋的实际建造过程对环境有害，主要是因为建造者不得不使用大量混凝土，而混凝土的生产是制造业二氧化碳排放的最大来源之一。
 
@@ -22,9 +22,9 @@ It’s true that the actual construction of the house was harmful to the environ
 
 ## Sentence 73
 
-The difficulty with the evidence produced by these studies, fascinating as they are in collecting together anecdotes and apparent similarities and exceptions, is that they are not what we would today call norm-referenced.
+However, the difficulty with the evidence produced by these studies, fascinating as they are in collecting together anecdotes and apparent similarities and exceptions, is that they are not what we would today call norm-referenced.
 
-> 尽管这些研究把种种轶事、表面上的相似之处以及例外情况汇集在一起，颇为引人入胜，但它们所产生的证据有一个问题：这些研究并不是我们今天所说的“以常模为参照的”研究。
+> 不过，尽管这些研究把种种轶事、表面上的相似之处以及例外情况汇集在一起，颇为引人入胜，但它们所产生的证据有一个问题：这些研究并不是我们今天所说的“以常模为参照的”研究。
 
 ### 语法笔记
 
@@ -49,9 +49,9 @@ The difficulty ... is that ...。
 
 ## Sentence 74
 
-Businesses are finding that ethnography can offer them deeper insight into the possible needs of customers, either present or future, as well as providing valuable information about their attitudes towards existing products.
+Well, businesses are finding that ethnography can offer them deeper insight into the possible needs of customers, either present or future, as well as providing valuable information about their attitudes towards existing products.
 
-> 企业发现，民族志研究不仅能帮助它们更深入地了解现有或未来顾客可能的需求，还能提供有关顾客对现有产品态度的宝贵信息。
+> 其实，企业发现，民族志研究不仅能帮助它们更深入地了解现有或未来顾客可能的需求，还能提供有关顾客对现有产品态度的宝贵信息。
 
 ### 语法笔记
 
@@ -59,13 +59,13 @@ Businesses are finding that ethnography can offer them deeper insight into the p
 
 ## Sentence 75
 
-Education is a hiring requirement for 60% of employment opportunities, but 40% of human resources staff say that if they do not know a lot about the value of documents attained elsewhere, they will not recognize them.
+Education is a hiring requirement for 60% of employment opportunities, but 40% of human resources staff say that if they do not know a lot about the value of documents attained elsewhere, they will not recognise them.
 
-> 有 60% 的就业机会都会对应聘者的教育背景提出要求，但是 40% 的人力部工作人员表示，如果他们并不十分了解应聘者从其他地方获得的资历证书的价值，他们将不予以认可。
+> 在 60% 的就业机会中，教育背景是招聘条件之一。但有 40% 的人力资源工作人员表示，如果对在其他地方取得的资历证书的价值了解不多，他们就不会认可这些证书。
 
 ### 语法笔记
 
-本句是由 but 连接的并列句。前一分句的主干是 Education is a hiring requirement，后一分句的主干是 40% of human resources staff say that，其中 that 引导宾语从句，作 say 的宾语。在这个宾语从句中，if 引导了一个条件状语从句。
+but 连接 Education is a hiring requirement... 和 40% of human resources staff say...。say 后的 that 从句包含 if 引导的条件状语从句。attained elsewhere 是修饰 documents 的过去分词短语，them 指这些资历证书。recognise 在这里指认可证书所代表的资历。
 
 ## Sentence 76
 
@@ -119,7 +119,7 @@ These discoveries have led to the field known as neuroeconomics, which studies t
 
 While the detrimental effects of noise in classroom situations are not limited to children experiencing disability, those with a disability that affects their processing of speech and verbal communication could be extremely vulnerable.
 
-> 尽管教室噪音不仅仅对残疾的孩子有不利影响，但是那些在语音处理和口头交流方面有障碍的孩子却极易受影响。
+> 课堂噪声也会对其他儿童产生不利影响，但那些因障碍而难以处理语音和口头交流信息的儿童，可能特别容易受到影响。
 
 ### 语法笔记
 

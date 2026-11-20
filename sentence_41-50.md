@@ -2,27 +2,27 @@
 
 ## Sentence 41
 
-As the medical world continues to grapple with what’s acceptable and what’s not, it is clear that companies must continue to be heavily scrutinized for their sales and marketing strategies.
+But as the medical world continues to grapple with what’s acceptable and what’s not, it is clear that companies must continue to be heavily scrutinized for their sales and marketing strategies.
 
-> 随着医学界持续努力解决哪些是可接受的和哪些是不可接受的这一底线问题，有一点是清楚的，（制药）公司的销售和市场策略必须继续受到严格审查。
+> 但是，随着医学界继续努力厘清哪些做法可以接受、哪些不可接受，制药公司的销售和营销策略显然仍须受到严格审查。
 
 ### 语法笔记
 
-本句的主干是 it is clear that，其中 that 引导主语从句，it 作形式主语。句首 as 引导时间状语从句；句中两处 what 分别引导两个宾语从句，作 grapple with 的宾语，what's not 后面省略了 acceptable。
+主句的主干是 it is clear that...，it 作形式主语，that 从句作后置的主语。But 承接上文，as 引导时间状语从句。what’s acceptable 和 what’s not 并列作 grapple with 的宾语，后一个分句省略了 acceptable。companies 在上文指制药公司。
 
 ## Sentence 42
 
-The reasoning is that if you replenish the ice sheets and frozen waters of the high latitudes, more light will be reflected back into space, so reducing the warming of oceans and atmosphere.
+The reasoning is that if you replenish the ice sheets and frozen waters of the high latitudes, more light will be reflected back into space, so reducing the warming of the oceans and atmosphere.
 
 > 其理论依据是，如果你补充了高纬度地区的冰盖和冰冻水域，更多的光线将会反射回太空，从而减少海洋和大气变暖。
 
 ### 语法笔记
 
-本句的主干是 The reasoning is that...，that 引导表语从句。表语从句内，if you replenish... 是条件状语从句，主干是 more light will be reflected back into space。so reducing the warming of oceans and atmosphere 是表示结果的现在分词短语，说明更多光线反射回太空所带来的结果；它不属于狭义的 if 条件从句内部。
+本句的主干是 The reasoning is that...，that 引导表语从句。表语从句中，if you replenish... 是条件状语从句，主干是 more light will be reflected back into space。so reducing the warming of the oceans and atmosphere 是说明结果的现在分词短语。
 
 ## Sentence 43
 
-A final theory is related to group behaviour , and suggests that sea mammals cannot distinguish between sick and healthy leaders and will follow sick leaders, even to an inevitable death.
+A final theory is related to group behaviour, and suggests that sea mammals cannot distinguish between sick and healthy leaders and will follow sick leaders, even to an inevitable death.
 
 > 最后一种理论与群体行为有关，认为海洋哺乳动物无法分辨患病和健康的首领，会追随患病的首领，甚至走向不可避免的死亡。
 
@@ -44,7 +44,7 @@ From earliest childhood we are so bound up with our system of numeration that it
 
 One of my purposes in writing this book is to give readers who haven’t had the opportunity to see and enjoy real mathematics the chance to appreciate the mathematical way of thinking.
 
-> 我写这本书的目的之一是给那些没能看到和享受真正的数学的读者一个机会去欣赏数学的思维方式。
+> 我写这本书的目的之一，是让还没有机会领略真正数学的读者体会数学思维方式。
 
 ### 语法笔记
 
@@ -72,9 +72,9 @@ For many enthusiasts, the ultimate flight fantasy is the jet pack, a small piece
 
 ## Sentence 48
 
-The typical way of talking to a baby-high-pitched, exaggerated and repetitious-is a source of fascination for linguists who hope to understand how “baby talk” impacts on learning.
+The typical way of talking to a baby – high-pitched, exaggerated and repetitious – is a source of fascination for linguists who hope to understand how ‘baby talk’ impacts on learning.
 
-> 人们对婴儿说话时，通常会提高声调、夸张表达并反复重复；这种说话方式令希望了解它如何影响学习的语言学家着迷。
+> 人们对婴儿说话时，通常声调较高、语气夸张，并频繁重复。这种说话方式令语言学家着迷，他们希望弄清这种“婴儿话”如何影响学习。
 
 ### 语法笔记
 

@@ -2,13 +2,13 @@
 
 ## Sentence 21
 
-It’s true there are new regulations for mercury emissions from power plants, but these will need billions of dollars to implement and increase costs for everyone.
+It’s true there are new regulations for mercury emissions from power plants, but these will need billions of dollars to implement, and increase costs for everyone.
 
 > 的确，发电厂的汞排放已有新的规定，但实施这些规定将需要数十亿美元，还会增加所有人的成本。
 
 ### 语法笔记
 
-本句是由 but 连接的并列句，前一分句的主干是 It's true。It作形式主语，代替后面真正的主语从句 there are... power plants，后一个分句的主干是 these will need billions of dollars and increase costs。
+本句由 but 连接前后两个分句。It’s true 后接省略 that 的主语从句 there are new regulations for mercury emissions from power plants，it 作形式主语。these 指新规，will 同时管辖 need billions of dollars to implement 和 increase costs for everyone。两项分别说明实施新规所需的费用和新规带来的成本增加。
 
 ## Sentence 22
 
@@ -66,9 +66,8 @@ If identical twins are more similar to each other with respect to an ailment tha
 
 > 如果就患某种疾病而言，同卵双胞胎比异卵双胞胎有更多的相似之处，那么这种疾病的易感性一定至少有一部分是源于遗传的。
 
-
-
 ### 语法笔记
+
 主句的主干是 vulnerability to the disease must be rooted in heredity。If 引导一个条件状语从句。在条件状语从句中使用了比较级形式，其主干是 identical twins are more similar to each other than fraternal twins are。
 
 
@@ -76,11 +75,11 @@ If identical twins are more similar to each other with respect to an ailment tha
 
 Finally, perhaps the most graphic expressions of self-awareness in general can be seen in the displays of rage which are most common from 18 months to 3 years of age.
 
-> 最后，一般的自我认知最形象的表达方式大概是愤怒，这在18个月到3岁的孩子身上最为常见。
+> 最后，总体来看，自我意识最鲜明的表现也许是发怒。这种表现最常见于 18 个月至 3 岁的儿童。
 
 ### 语法笔记
 
-本句的主干是 the most graphic expressions of self-awareness can be seen in the displays of rage。句中 which 引导定语从句，修饰 the displays of rage。
+本句的主干是 the most graphic expressions of self-awareness can be seen in the displays of rage。in general 修饰 self-awareness。which 引导的定语从句修饰 the displays of rage，说明发怒的表现在哪个年龄段最常见。
 
 ## Sentence 29
 
